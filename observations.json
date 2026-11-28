@@ -1,0 +1,29 @@
+{
+  "singletons": {
+    "A": {
+      "record-1": 1,
+      "record-2": 1
+    },
+    "B": {
+      "record-2": 1
+    }
+  },
+  "observations": [
+    {
+      "args": [
+        "A",
+        "B"
+      ],
+      "effects": {
+        "record-1": 1,
+        "record-2": 2
+      }
+    }
+  ],
+  "queries": [
+    [
+      "B",
+      "A"
+    ]
+  ]
+}
